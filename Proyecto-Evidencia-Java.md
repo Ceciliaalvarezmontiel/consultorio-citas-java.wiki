@@ -23,11 +23,11 @@ El propósito central del programa fue permitir el registro y la gestión de doc
 
 **Diagrama de Flujo**
 
-(Aquí se debe agregar la imagen que refleja las decisiones del menú principal y sus funciones)
+<img width="372" alt="image" src="https://github.com/user-attachments/assets/a11fbcd6-be56-4e63-9dc7-3566d04284fe" />
 
 **Diagrama de Clases**
 
-(Colocar aquí la imagen correspondiente al diseño de clases, incluyendo relaciones de agregación y dependencia)
+<img width="327" alt="image" src="https://github.com/user-attachments/assets/5afc9c29-9c7d-4391-affd-831b9d21ac58" />
 
 **Clases que construyen el sistema:**
 
