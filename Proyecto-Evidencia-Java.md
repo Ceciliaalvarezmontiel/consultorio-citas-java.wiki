@@ -31,25 +31,25 @@ El propósito central del programa fue permitir el registro y la gestión de doc
 
 **Clases que construyen el sistema:**
 
-Doctor
+- Doctor
 Descripción: Representa un doctor con su ID, nombre completo y especialidad.
 
-Paciente
+- Paciente
 Descripción: Representa un paciente registrado. Incluye identificador único y nombre.
 
-Cita
+- Cita
 Descripción: Representa una cita médica, con fecha, hora y motivo, y está ligada a un doctor y un paciente.
 
-Administrador
+- Administrador
 Descripción: Controla el acceso al sistema mediante usuario y contraseña.
 
-ArchivoManager
+- ArchivoManager
 Descripción: Encargada de leer y escribir en archivos CSV para los registros de doctores y pacientes.
 
-Controlador
+- Controlador
 Descripción: Gestiona el menú, recibe datos del usuario y ejecuta las operaciones.
 
-Main
+- Main
 Descripción: Punto inicial del programa. Crea y lanza el controlador.
 
 **Pseudocódigo:**
